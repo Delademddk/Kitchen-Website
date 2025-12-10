@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Deco</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="Style/style.css"/>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item logo"><a href="#home"><img src="Images/logo.webp" alt="logo"></a></li>
+            <li class="nav-item"><a href="#home" class="nav-link">HOME</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">ABOUT</a></li>
+            <li class="nav-item"><a href="#shop" class="nav-link">SHOP</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">CONTACT</a></li>
+            <li class="nav-item phone-icon"><a href="#contact"><i id="phone-icon" class="fa fa-phone"></i></a> </li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <img class="home-image" src="/Images/living.webp" alt="pub">
+        <div class="home-container">
+            <h2 class="home-title">LUXURYDECO KITCHEN</h2>
+            <h2 class="home-title-2">Get the look of a<br> luxury interior design without breaking the bank</h2>
+            <div class="home-buttons">
+                <form action="" method="post">
+                    <input type="email" id="text" placeholder="E-mail address">
+                </form>
+               <a href="#contact" ><button class="home-btn">Subscribe</button></a>  
+            </div>
+            
+        </div> 
+    </section>
+    
+    <section id="about">
+        
+        <div class="about-container">
+            <h1 class="about-us">ABOUT US</h1>
+            <p class="about-text">Many people choose to decorate their homes in luxury, with interior design items that can cost hundreds or even thousands of euros, but this might not be the right choice for your budget or your home's decor. Fortunately, there are many other options that allow you to achieve a luxurious interior design look at prices that suit your needs and tastes. Here are a few choices to get you started on achieving the style you desire while staying within your budget.</p>   
+        </div>
+        <img class="about-image" src="Images/decor.jpg" alt="decor"> 
+    </section>
+
+    <section id="shop">
+        <div class="shop-header">
+            <h2>Shop</h2>
+        </div>
+        
+        <div class="shop-container">
+            <div class="product-card">
+                <span class="discount-badge">-25.89%</span>
+                <div class="product-image">
+                    <img src="Images/mouse.webp" alt="Ergonomic Mouse">
+                </div>
+                <div class="product-details">
+                    <h3>ergonomic mouse</h3>
+                    <p>Vertical USB optical mouse, ergonomic design, for computer, relieves wrist strain.</p>
+                    <div class="price-container">
+                        <span class="old-price">¢ 30.90</span>
+                        <span class="new-price">¢ 22.90</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="discount-badge">-26.3%</span>
+                <div class="product-image">
+                    <img src="Images/wireless-mouse.webp" alt="Wireless Mouse">
+                </div>
+                <div class="product-details">
+                    <h3>ergonomic wireless mouse</h3>
+                    <p>Wireless mouse, vertical gaming mouse, ergonomic USB computer mouse, 1600 DPI.</p>
+                    <div class="price-container">
+                        <span class="old-price">¢ 36.50</span>
+                        <span class="new-price">¢ 26.90</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="discount-badge">-23.81%</span>
+                <div class="product-image">
+                    <img src="Images/phone-holder.webp" alt="Phone Holder">
+                </div>
+                <div class="product-details">
+                    <h3>360° magnetic phone holder</h3>
+                    <p>Magnetic car phone holder, anti-slip, 360-degree rotating, universal mount.</p>
+                    <div class="price-container">
+                        <span class="old-price">¢ 21.00</span>
+                        <span class="new-price">¢ 16.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="discount-badge">-30.19%</span>
+                <div class="product-image">
+                    <img src="Images/statue.jpg" alt="Love Statue">
+                </div>
+                <div class="product-details">
+                    <h3>Love Statue in Resin</h3>
+                    <p>Lovers statue, mini resin sculpture, small ornaments, home decoration.</p>
+                    <div class="price-container">
+                        <span class="old-price">¢ 30.80</span>
+                        <span class="new-price">¢ 21.50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h1 class="contact-main-header">CONTACT</h1>
+        
+        <div class="contact-container">
+            <div class="contact-left">
+                <h2 class="contact-sub-header">SEND US A MESSAGE</h2>
+                <p class="mandatory">*Denotes Mandatory Fields</p>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name*</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email*</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" placeholder="Type message here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">SUBMIT</button>
+                </form>
+            </div> 
+        </div>
+    </section>
+    
+    <footer id="footer">
+        <ul class="footer-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+        <p class="footer-text">Copyright © 2025 All rights reserved - luxury kitchen decor</p>
+    </footer>
+
+</body>
+</html>
